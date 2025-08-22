@@ -1,0 +1,11 @@
+cd C:\Users\dileep01\Desktop\coding_challenge
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+python generate_audio.py
+python stitch.py -m "hello dileep" -a ./audios -o ./output/hello_dileep.mp3
+
+
+
+python stitch_combo.py -m "hello dileep" -a ./audios -o ./output/hello_dileep.mp3
+
